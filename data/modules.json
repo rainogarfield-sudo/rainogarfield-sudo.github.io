@@ -1,27 +1,14 @@
 {
   "meta": {
-    "siteTitle": "Dr. Owl 的小站",
-    "siteDesc": "一个放作品、笔记和安静想法的小角落。",
-    "footer": "本站内容仅作展示"
+    "siteTitle": "Dr. Owl",
+    "logo": "images/owl.webp",
+    "contact": "rainogarfield@gmail.com",
+    "siteDesc": "",
+    "footer": ""
   },
   "modules": [
-    {
-      "id": "works",
-      "title": "作品",
-      "type": "list",
-      "order": 1
-    },
-    {
-      "id": "notes",
-      "title": "笔记",
-      "type": "list",
-      "order": 2
-    },
-    {
-      "id": "about",
-      "title": "关于",
-      "type": "page",
-      "order": 3
-    }
+    { "id": "calendar", "title": "calendar", "type": "list", "order": 1 },
+    { "id": "activity", "title": "activity", "type": "list", "order": 2 },
+    { "id": "others", "title": "others", "type": "list", "order": 3 }
   ]
 }
