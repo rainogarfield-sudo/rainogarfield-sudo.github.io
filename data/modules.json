@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "siteTitle": "鲸鲸的小站",
+    "siteDesc": "随手放一些作品和笔记，慢慢更新。",
+    "footer": "本站内容仅作展示"
+  },
+  "modules": [
+    { "id": "works", "title": "作品", "type": "list", "order": 1 },
+    { "id": "notes", "title": "笔记", "type": "list", "order": 2 },
+    { "id": "about", "title": "关于", "type": "page", "order": 3 }
+  ]
+}

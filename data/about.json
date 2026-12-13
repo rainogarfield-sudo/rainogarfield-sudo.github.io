@@ -1,0 +1,4 @@
+{
+  "title": "关于",
+  "content": "<p>这里写一段自我介绍。可以用简单的 HTML：</p><h2>一段小标题</h2><p>段落文字。<strong>加粗</strong>、<em>斜体</em>、<a href=\"https://github.com\">链接</a>。</p><p>想换行就再写一个 &lt;p&gt; 标签。</p><p>想加图片：<code>&lt;img src=\"images/你的图.jpg\" alt=\"\"&gt;</code>（图片先传到仓库的 images 文件夹里）。</p>"
+}
