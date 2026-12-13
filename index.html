@@ -172,8 +172,12 @@ async function getJSON(path){
     $('siteContact').hidden = false;
   }
 
-  if (meta.footer) $('footL').textContent = meta.footer;
-  $('footR').textContent = '© ' + new Date().getFullYear();
+  if (meta.footer) {
+    $('footL').textContent = meta.footer;
+    $('footR').textContent = '© ' + new Date().getFullYear();
+  } else {
+    document.querySelector('footer').style.display = 'none';
+  }
 
   const tabs = $('tabs');
   const main = $('main');
