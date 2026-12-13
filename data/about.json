@@ -1,4 +1,4 @@
 {
-  "title": "关于",
-  "content": "<p>这里写一段自我介绍。可以用简单的 HTML：</p><h2>一段小标题</h2><p>段落文字。<strong>加粗</strong>、<em>斜体</em>、<a href=\"https://github.com\">链接</a>。</p><p>想换行就再写一个 &lt;p&gt; 标签。</p><p>想加图片：<code>&lt;img src=\"images/你的图.jpg\" alt=\"\"&gt;</code>（图片先传到仓库的 images 文件夹里）。</p>"
+  "title": "314",
+  "content": "<p style='text-align:center;margin:0 0 26px'><img src='images/owl.png' alt='Dr. Owl' style='width:170px;max-width:50%;height:auto'></p>\n<h2>Established by Dr. Owl</h2>\n<p>A small corner of the internet for works, notes, and quiet thoughts.</p>\n<p>你好，这里是 <strong>Dr. Owl</strong> 的小站：左边放<strong>作品</strong>，中间是<strong>笔记</strong>，这一页是<strong>关于</strong>。</p>\n<ul>\n  <li><strong>名字</strong>：Dr. Owl</li>\n  <li><strong>在做</strong>：整理作品、记录学习笔记</li>\n  <li><strong>联系</strong>：<a href='https://github.com' target='_blank' rel='noopener'>GitHub</a> · <a href='mailto:you@example.com'>you@example.com</a></li>\n</ul>\n<!-- 想改这段文字：打开 data/about.json，只改 content 里 <p> 和 <li> 之间的字即可。图片路径是 images/owl.png。 -->"
 }
