@@ -4,11 +4,22 @@
     "logo": "images/owl.webp",
     "contact": "rainogarfield@gmail.com",
     "siteDesc": "",
-    "footer": ""
+    "footer": "",
+    "gate": null
   },
   "modules": [
-    { "id": "calendar", "title": "calendar", "type": "list", "order": 1 },
-    { "id": "activity", "title": "activity", "type": "list", "order": 2 },
-    { "id": "others", "title": "others", "type": "list", "order": 3 }
+    { "id": "calendar", "title": "calendar", "type": "calendar", "order": 1, "pinnedLinks": [] },
+    { "id": "activity", "title": "activity", "type": "links", "order": 2,
+      "pinnedLinks": [
+        { "label": "学分查询", "url": "#", "note": "校园学分系统" }
+      ]
+    },
+    { "id": "competition", "title": "competition", "type": "links", "order": 3,
+      "pinnedLinks": [
+        { "label": "官方认证赛事名单", "url": "#", "note": "教育部 / 学会白名单" }
+      ]
+    },
+    { "id": "database", "title": "database", "type": "files", "order": 4, "pinnedLinks": [] },
+    { "id": "other", "title": "other", "type": "list", "order": 5, "pinnedLinks": [] }
   ]
 }

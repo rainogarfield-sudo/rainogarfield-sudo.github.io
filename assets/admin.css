@@ -1,0 +1,244 @@
+/* ============================================================
+   admin.html 专用样式（复用 site.css 的变量）
+   ============================================================ */
+
+.admin .wrap{ max-width:900px; }
+
+.a-head{ margin-bottom:26px; }
+.a-head h1{ margin:0 0 6px; font-size:26px; letter-spacing:-.01em; }
+.a-head p{ margin:0; color:var(--muted); font-size:14px; line-height:1.7; }
+
+.a-card{
+  margin-bottom:18px;
+  padding:20px 22px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--card);
+}
+
+.a-title{
+  margin:0 0 14px;
+  font-size:16px;
+  font-weight:650;
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+}
+.a-sub{
+  margin:26px 0 10px;
+  font-size:14px;
+  color:var(--muted);
+  font-weight:600;
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+}
+.a-hint{ color:var(--muted); font-size:12.5px; font-weight:400; }
+
+.a-grid2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.a-card label{ display:block; margin-bottom:12px; font-size:13.5px; color:var(--muted); }
+.a-card label > input,
+.a-card label > textarea,
+.a-card label > select{
+  display:block;
+  width:100%;
+  margin-top:5px;
+  padding:8px 11px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  color:var(--fg);
+  font:inherit;
+  font-size:14.5px;
+  outline:none;
+}
+.a-card label > input:focus,
+.a-card label > textarea:focus,
+.a-card label > select:focus{ border-color:var(--muted); }
+.a-card textarea{ min-height:78px; resize:vertical; line-height:1.65; }
+
+.a-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:14px 0 0;
+}
+.a-row-wrap{ flex-wrap:wrap; }
+
+.a-inline{ display:flex; align-items:center; gap:8px; margin:0; font-size:13.5px; color:var(--muted); }
+.a-inline select{ margin:0; width:auto; min-width:150px; }
+
+.a-btn{
+  padding:7px 14px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  color:var(--fg);
+  font-size:14px;
+  cursor:pointer;
+  transition:border-color .15s, background .15s;
+}
+.a-btn:hover{ border-color:var(--muted); }
+.a-primary{ background:var(--fg); border-color:var(--fg); color:var(--bg); }
+.a-primary:hover{ opacity:.88; }
+.a-btn:disabled{ opacity:.45; cursor:not-allowed; }
+
+.a-msg{ font-size:13px; color:var(--muted); }
+.a-msg.ok{ color:var(--ok); }
+.a-msg.bad{ color:var(--bad); }
+
+.a-note{ margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.7; }
+.a-note code{ padding:1px 5px; border-radius:4px; background:var(--chip); font-size:12.5px; }
+.a-note a{ border-bottom:1px solid var(--line); }
+
+.a-det{ margin-top:12px; font-size:13.5px; }
+.a-det summary{ cursor:pointer; color:var(--muted); }
+
+.a-form{
+  margin-top:16px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+}
+
+.a-items{ display:flex; flex-direction:column; gap:6px; }
+
+.a-item{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 10px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  font-size:14px;
+}
+.a-item .t{ flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.a-item .n{ color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums; }
+.a-item.editing{ border-color:var(--fg); }
+
+.a-ico{
+  width:26px; height:26px;
+  display:inline-flex; align-items:center; justify-content:center;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--card);
+  color:var(--muted);
+  font-size:12px;
+  line-height:1;
+  cursor:pointer;
+}
+.a-ico:hover{ border-color:var(--muted); color:var(--fg); }
+.a-ico.on{ color:var(--warn); border-color:var(--warn); }
+
+.a-empty{ padding:20px 0; color:var(--muted); font-size:13.5px; }
+
+.a-pub{
+  margin-top:22px;
+  padding-top:18px;
+  border-top:1px solid var(--line);
+}
+
+/* 置顶入口编辑 */
+.a-pins{ display:flex; flex-direction:column; gap:10px; }
+.a-pin{
+  display:grid;
+  grid-template-columns:1fr 1.2fr 1fr 30px;
+  gap:8px;
+  align-items:center;
+}
+.a-pin input{
+  padding:7px 10px;
+  border:1px solid var(--line);
+  border-radius:7px;
+  background:var(--bg);
+  color:var(--fg);
+  font:inherit;
+  font-size:13.5px;
+  outline:none;
+}
+.a-pin input:focus{ border-color:var(--muted); }
+
+/* 文件面板（AdminFiles 渲染） */
+.a-files{ margin-top:8px; }
+
+.fm-bar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+  padding:10px 12px;
+  margin-bottom:10px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  font-size:13px;
+  color:var(--muted);
+}
+.fm-bar strong{ color:var(--fg); font-weight:600; }
+
+.fm-table{ width:100%; border-collapse:collapse; font-size:13.5px; }
+.fm-table th{
+  text-align:left;
+  padding:6px 8px;
+  border-bottom:1px solid var(--line);
+  color:var(--muted);
+  font-size:12px;
+  font-weight:500;
+  letter-spacing:.03em;
+}
+.fm-table td{
+  padding:7px 8px;
+  border-bottom:1px solid var(--line);
+  vertical-align:middle;
+}
+.fm-table tr.is-orphan td{ background:color-mix(in srgb, var(--bad) 6%, transparent); }
+.fm-name{ font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12.5px; }
+.fm-ref{ color:var(--muted); }
+.fm-orphan{ color:var(--bad); font-size:12px; }
+
+.a-log{
+  margin:0;
+  padding:10px 12px;
+  min-height:60px;
+  max-height:220px;
+  overflow:auto;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  color:var(--muted);
+  font:12.5px/1.65 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space:pre-wrap;
+}
+
+.a-foot{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:26px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:12.5px;
+}
+.a-foot a{ border-bottom:1px solid var(--line); }
+
+.a-file{
+  padding:6px 8px;
+  border:1px dashed var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  font-size:13px;
+  max-width:100%;
+}
+
+@media (max-width:640px){
+  .a-grid2{ grid-template-columns:1fr; }
+  .a-pin{ grid-template-columns:1fr 1fr; }
+  .a-pin .a-ico{ justify-self:end; }
+  .a-card{ padding:16px; }
+}

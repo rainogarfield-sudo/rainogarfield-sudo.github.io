@@ -3,444 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>编辑网站 · Dr. Owl</title>
-<style>
-  :root{--bg:#fbfbfa;--fg:#1c1c1a;--muted:#77756e;--line:#e6e4df;--card:#fff;--chip:#f1efea;--good:#2e7d4f;--bad:#c0402a}
-  @media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ececea;--muted:#9a9892;--line:#2c2b28;--card:#1b1b19;--chip:#242320;--good:#5fbe8a;--bad:#e07055}}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-  .wrap{max-width:860px;margin:0 auto;padding:34px 20px 90px}
-  h1{font-size:22px;margin:0 0 6px;letter-spacing:-.01em}
-  .hint{color:var(--muted);font-size:13.5px;margin:0 0 22px;line-height:1.8}
-  h2{font-size:15px;margin:32px 0 12px;color:var(--muted);font-weight:600;letter-spacing:.02em}
-  label{display:block;font-size:13px;color:var(--muted);margin:12px 0 5px}
-  input,textarea,select{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--fg);font:inherit;font-size:14px;outline:none}
-  input:focus,textarea:focus,select:focus{border-color:var(--muted)}
-  textarea{resize:vertical;min-height:62px}
-  .row{display:flex;gap:12px}
-  .row > *{flex:1;min-width:0}
-  button{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:9px 16px;border-radius:9px;font:inherit;font-size:14px;cursor:pointer}
-  button:hover{border-color:var(--muted)}
-  button:disabled{opacity:.5;cursor:default}
-  button.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-  button.go{background:var(--good);color:#fff;border-color:var(--good)}
-  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
-  .items{margin-top:14px;display:flex;flex-direction:column;gap:8px}
-  .item{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
-  .item .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
-  .item .n{color:var(--muted);font-size:12px;white-space:nowrap}
-  .item button{padding:4px 9px;font-size:13px;line-height:1.4}
-  .item .star.on{color:#d0552f;border-color:#d0552f}
-  .empty{color:var(--muted);font-size:13.5px;padding:16px 0}
-  pre{background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;max-height:300px;font-size:12.5px;line-height:1.6;white-space:pre-wrap;word-break:break-all}
-  .ok{color:var(--good);font-size:13px}
-  .bad{color:var(--bad);font-size:13px}
-  .warn{border-left:3px solid #d0552f;padding:10px 14px;background:var(--chip);border-radius:0 8px 8px 0;font-size:13.5px;color:var(--muted);margin:16px 0}
-  .log{margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.8;max-height:200px;overflow:auto;background:var(--chip);border-radius:9px;padding:12px 14px;display:none}
-  .log.show{display:block}
-  .hidden{display:none}
-  details{background:var(--chip);border-radius:10px;padding:12px 16px;margin:14px 0}
-  summary{cursor:pointer;font-size:13.5px;color:var(--muted)}
-  fieldset{border:1px solid var(--line);border-radius:12px;padding:4px 16px 16px;margin:0}
-  legend{font-size:13px;color:var(--muted);padding:0 6px}
-</style>
+<link rel="icon" href="images/owl.webp">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/admin.css">
 </head>
-<body>
-<div class="wrap">
-  <h1>编辑网站</h1>
-  <p class="hint">
-    填完内容点「发布到网站」，大约 30 秒后 GitHub Pages 会自动更新，刷新网站即可看到。<br>
-    第一次使用请先在下面填一次 GitHub Token（只存在你自己的浏览器里）。
-  </p>
+<body class="admin">
 
-  <h2>1. 连接 GitHub</h2>
-  <fieldset>
-    <legend>只需要设一次</legend>
-    <div class="row">
-      <div>
-        <label>用户名</label>
-        <input id="owner" placeholder="rainogarfield-sudo">
-      </div>
-      <div>
-        <label>仓库名</label>
-        <input id="repo" placeholder="rainogarfield-sudo.github.io">
-      </div>
+<div class="wrap">
+  <header class="a-head">
+    <h1>编辑网站</h1>
+    <p>改完点「发布到网站」，约 30 秒后 GitHub Pages 自动更新。Token 只存在这台电脑的浏览器里。</p>
+  </header>
+
+  <!-- 1. 连接 -->
+  <section class="a-card">
+    <h2 class="a-title">1. 连接 GitHub <span class="a-hint">只需设一次</span></h2>
+    <div class="a-grid2">
+      <label>用户名<input id="owner" placeholder="rainogarfield-sudo"></label>
+      <label>仓库名<input id="repo" placeholder="rainogarfield-sudo.github.io"></label>
     </div>
-    <label>Token（fine-grained，权限选 Contents: Read and write）</label>
-    <input id="token" type="password" placeholder="github_pat_...">
-    <div class="btnrow">
-      <button id="saveCfg">保存设置</button>
-      <button id="testBtn">测试连接</button>
-      <span id="cfgMsg"></span>
+    <label>Token（fine-grained，权限 Contents: Read and write）
+      <input id="token" type="password" placeholder="github_pat_...">
+    </label>
+    <div class="a-row">
+      <button id="saveCfg" class="a-btn">保存设置</button>
+      <button id="testBtn" class="a-btn">测试连接</button>
+      <span id="cfgMsg" class="a-msg"></span>
     </div>
-    <details>
+    <details class="a-det">
       <summary>怎么生成 Token？</summary>
-      <p style="margin:10px 0 0;font-size:13.5px;color:var(--muted);line-height:1.8">
+      <p class="a-note">
         打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> →
-        Token name 随便填 → Expiration 选 No expiration 或 1 年 →
-        Repository access 选 <b>Only select repositories</b>，勾你那个仓库 →
-        Permissions 展开 <b>Repository permissions</b>，把 <b>Contents</b> 改成 <b>Read and write</b> →
-        拉到最下面 Generate token → 复制那串 <code>github_pat_...</code> 粘到上面。
+        Repository access 选 <code>Only select repositories</code> 并勾选这个仓库 →
+        Permissions 里 <code>Contents</code> 设为 <code>Read and write</code> →
+        Generate token → 复制 → 粘到上面 → 保存设置 → 测试连接。
       </p>
     </details>
-  </fieldset>
+  </section>
 
-  <h2>2. 选栏目</h2>
-  <div class="row">
-    <div>
-      <select id="mod">
-        <option value="calendar">calendar</option>
-        <option value="activity">activity</option>
-        <option value="others">others</option>
-        <option value="__custom">其他 / 自定义文件名</option>
-      </select>
+  <!-- 2. 内容 -->
+  <section class="a-card">
+    <h2 class="a-title">2. 内容</h2>
+
+    <div class="a-row a-row-wrap">
+      <label class="a-inline">栏目
+        <select id="mod"></select>
+      </label>
+      <button id="loadBtn" class="a-btn">从网站载入这个栏目</button>
+      <button id="clearBtn" class="a-btn">清空本地列表</button>
+      <span id="loadMsg" class="a-msg"></span>
     </div>
-    <div id="customWrap" class="hidden">
-      <input id="customName" placeholder="自定义文件名（不带 .json）">
+
+    <form id="form" class="a-form" autocomplete="off"></form>
+
+    <div class="a-row">
+      <button id="addBtn" class="a-btn a-primary">添加到列表</button>
+      <button id="resetBtn" class="a-btn">清空表单</button>
+      <span id="formMsg" class="a-msg"></span>
     </div>
-  </div>
-  <div class="btnrow">
-    <button id="loadBtn">从网站载入这个栏目</button>
-    <button id="clearBtn">清空本地列表</button>
-    <span id="loadMsg"></span>
-  </div>
 
-  <h2>3. 填一条内容</h2>
-  <label>标题</label>
-  <input id="f_title" placeholder="这条内容叫什么">
-  <label>正文 / 描述（可留空，支持换行）</label>
-  <textarea id="f_summary" placeholder="写点什么"></textarea>
-  <div class="row">
-    <div>
-      <label>标签（逗号分隔，可留空）</label>
-      <input id="f_tags" placeholder="2026, 旅行">
+    <h3 class="a-sub">当前列表 <span class="a-hint" id="listCount"></span></h3>
+    <div id="items" class="a-items"></div>
+
+    <div class="a-row a-pub">
+      <button id="pubBtn" class="a-btn a-primary">发布到网站</button>
+      <span id="pubMsg" class="a-msg"></span>
     </div>
-    <div>
-      <label>日期</label>
-      <input id="f_date" type="date">
+  </section>
+
+  <!-- 3. 置顶入口 -->
+  <section class="a-card">
+    <h2 class="a-title">3. 顶部固定入口 <span class="a-hint">学分查询 / 赛事名单这类</span></h2>
+    <p class="a-note">只在 activity、competition 这两个栏目顶部显示。改完要点「保存固定入口」。</p>
+    <div id="pinEditor" class="a-pins"></div>
+    <div class="a-row">
+      <button id="pinAdd" class="a-btn">+ 添加入口</button>
+      <button id="pinSave" class="a-btn a-primary">保存固定入口</button>
+      <span id="pinMsg" class="a-msg"></span>
     </div>
-  </div>
-  <label>外部链接（可留空；填了整张卡片可点击）</label>
-  <input id="f_link" placeholder="https://…">
-  <label>封面图（可留空）</label>
-  <input id="f_cover" placeholder="images/xxx.jpg">
+  </section>
 
-  <div class="btnrow">
-    <button class="primary" id="addBtn">添加到列表</button>
-    <button id="resetForm">清空表单</button>
-  </div>
+  <!-- 4. 文件 -->
+  <section class="a-card">
+    <h2 class="a-title">4. 文件库 <span class="a-hint">files/ 目录</span></h2>
 
-  <h2>4. 顺序（★ 置顶，↑↓ 移动）</h2>
-  <div class="items" id="items"><div class="empty">还没有条目。先在上面添加，或点「从网站载入」。</div></div>
+    <div class="a-row a-row-wrap">
+      <input id="fileInput" type="file" multiple class="a-file">
+      <button id="uploadBtn" class="a-btn a-primary">上传到 files/</button>
+      <span id="upMsg" class="a-msg"></span>
+    </div>
+    <p class="a-note">单个文件建议 &lt; 20 MB；更大的走 GitHub Releases 或外部网盘链接，在 database 里填「外部链接」即可。</p>
 
-  <h2>5. 发布</h2>
-  <div class="btnrow">
-    <button class="go" id="publishBtn">发布到网站</button>
-    <button id="downloadBtn">下载 JSON</button>
-    <button id="copyBtn">复制 JSON</button>
-  </div>
-  <div id="log" class="log"></div>
-  <pre id="preview" style="margin-top:16px"></pre>
+    <div id="filesPanel" class="a-files"></div>
+  </section>
 
-  <h2>6. 上传图片</h2>
-  <p class="hint" style="margin-bottom:10px">选的图会自动压到合适的尺寸再传，传完把路径（会自动填好）粘到「封面图」里。</p>
-  <div class="btnrow">
-    <input type="file" id="imgFile" accept="image/*" style="max-width:340px">
-    <button id="upBtn">上传到 images/</button>
-  </div>
-  <div id="imgLog" class="log"></div>
+  <section class="a-card">
+    <h2 class="a-title">日志</h2>
+    <pre id="log" class="a-log"></pre>
+  </section>
 
-  <div class="warn">
-    这个页面只用在你自己的电脑上。Token 存在本机浏览器，不会写进网站文件。<br>
-    不要把这个页面（admin.html）的地址发给别人。
-  </div>
+  <footer class="a-foot">
+    <a href="index.html" target="_blank" rel="noopener">打开网站 →</a>
+    <span>这个页面不要发给别人。</span>
+  </footer>
 </div>
 
-<script>
-const $ = id => document.getElementById(id);
-const LS = 'owl-site-cfg';
-
-let cfg = {
-  owner: 'rainogarfield-sudo',
-  repo: 'rainogarfield-sudo.github.io',
-  token: '',
-  branch: 'main'
-};
-
-try { Object.assign(cfg, JSON.parse(localStorage.getItem(LS) || '{}')); } catch (e) {}
-$('owner').value = cfg.owner || '';
-$('repo').value = cfg.repo || '';
-$('token').value = cfg.token || '';
-
-let current = 'calendar';
-const store = { calendar: [], activity: [], others: [], __custom: [] };
-let remoteSha = null;
-
-function today(){
-  const d = new Date();
-  return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
-}
-$('f_date').value = today();
-
-/* ---------- 工具 ---------- */
-function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function msg(el, t, bad){ const m = $(el); m.textContent = t; m.className = bad ? 'bad' : 'ok'; if (t) setTimeout(() => { m.textContent=''; }, 4000); }
-function log(el, t){ const box = $(el); box.classList.add('show'); box.textContent += t + '\n'; box.scrollTop = box.scrollHeight; }
-function clearLog(el){ const box = $(el); box.textContent = ''; box.classList.remove('show'); }
-
-function b64enc(str){
-  const bytes = new TextEncoder().encode(str);
-  let bin = '';
-  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
-  return btoa(bin);
-}
-function b64dec(b64){
-  const bin = atob(String(b64).replace(/\s/g, ''));
-  const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
-  return new TextDecoder().decode(bytes);
-}
-
-/* ---------- GitHub API ---------- */
-function apiBase(){ return `https://api.github.com/repos/${cfg.owner}/${cfg.repo}`; }
-function headers(){
-  return {
-    'Authorization': 'Bearer ' + cfg.token,
-    'Accept': 'application/vnd.github+json',
-    'X-GitHub-Api-Version': '2022-11-28'
-  };
-}
-async function ghGet(path){
-  const r = await fetch(`${apiBase()}/contents/${path}?ref=${cfg.branch}`, { headers: headers() });
-  if (r.status === 404) return null;
-  if (!r.ok) throw new Error(r.status + ' ' + (await r.text()).slice(0, 300));
-  return r.json();
-}
-async function ghPut(path, text, message){
-  let sha = null;
-  try { const cur = await ghGet(path); if (cur) sha = cur.sha; } catch (e) {}
-  const body = { message, content: b64enc(text), branch: cfg.branch };
-  if (sha) body.sha = sha;
-  const r = await fetch(`${apiBase()}/contents/${path}`, {
-    method: 'PUT',
-    headers: { ...headers(), 'Content-Type': 'application/json' },
-    body: JSON.stringify(body)
-  });
-  if (!r.ok) throw new Error(r.status + ' ' + (await r.text()).slice(0, 300));
-  return r.json();
-}
-
-/* ---------- 配置 ---------- */
-$('saveCfg').onclick = () => {
-  cfg.owner = $('owner').value.trim();
-  cfg.repo = $('repo').value.trim();
-  cfg.token = $('token').value.trim();
-  localStorage.setItem(LS, JSON.stringify(cfg));
-  msg('cfgMsg', '已保存在本机浏览器');
-};
-$('testBtn').onclick = async () => {
-  $('saveCfg').click();
-  msg('cfgMsg', '连接中…');
-  try {
-    const r = await fetch(apiBase(), { headers: headers() });
-    if (!r.ok) throw new Error(r.status + ' ' + (await r.text()).slice(0, 160));
-    const d = await r.json();
-    msg('cfgMsg', '连接成功：' + d.full_name);
-  } catch (e) { msg('cfgMsg', '失败：' + e.message, true); }
-};
-
-/* ---------- 栏目 ---------- */
-function fileName(){ return current === '__custom' ? ($('customName').value.trim() || 'items') : current; }
-function list(){ return store[current] || (store[current] = []); }
-
-$('mod').onchange = () => {
-  current = $('mod').value;
-  $('customWrap').classList.toggle('hidden', current !== '__custom');
-  render();
-};
-$('customName').oninput = () => preview();
-
-$('loadBtn').onclick = async () => {
-  $('saveCfg').click();
-  msg('loadMsg', '读取中…');
-  try {
-    const f = await ghGet(`data/${fileName()}.json`);
-    if (!f) throw new Error('仓库里没有 data/' + fileName() + '.json');
-    const data = JSON.parse(b64dec(f.content));
-    store[current] = Array.isArray(data) ? data : [];
-    render();
-    msg('loadMsg', '已载入 ' + store[current].length + ' 条');
-  } catch (e) { msg('loadMsg', '失败：' + e.message, true); }
-};
-
-$('clearBtn').onclick = () => {
-  if (!confirm('清空当前栏目的本地列表？（不影响网站，除非你发布）')) return;
-  store[current] = [];
-  render();
-};
-
-/* ---------- 列表 ---------- */
-function renumber(){ list().forEach((it, i) => { it.order = i + 1; }); }
-
-function render(){
-  const box = $('items');
-  const arr = list();
-  if (!arr.length){ box.innerHTML = '<div class="empty">还没有条目。先在上面添加，或点「从网站载入」。</div>'; preview(); return; }
-  box.innerHTML = arr.map((it, i) => `
-    <div class="item">
-      <span class="t" title="${escapeHtml(it.title)}">${escapeHtml(it.title || '(无标题)')}</span>
-      <span class="n">#${it.order ?? i+1}</span>
-      <button data-act="star" data-i="${i}" class="star ${it.pinned?'on':''}" title="置顶">★</button>
-      <button data-act="up" data-i="${i}" title="上移">↑</button>
-      <button data-act="down" data-i="${i}" title="下移">↓</button>
-      <button data-act="del" data-i="${i}" title="删除">✕</button>
-    </div>`).join('');
-  preview();
-}
-
-$('items').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  const i = +b.dataset.i, arr = list(), act = b.dataset.act;
-  if (act === 'del') arr.splice(i, 1);
-  if (act === 'star') arr[i].pinned = !arr[i].pinned;
-  if (act === 'up' && i > 0) [arr[i-1], arr[i]] = [arr[i], arr[i-1]];
-  if (act === 'down' && i < arr.length - 1) [arr[i+1], arr[i]] = [arr[i], arr[i+1]];
-  renumber(); render();
-});
-
-$('addBtn').onclick = () => {
-  const title = $('f_title').value.trim();
-  if (!title) { alert('请先填标题'); return; }
-  const tags = $('f_tags').value.split(/[,，]/).map(s => s.trim()).filter(Boolean);
-  list().push({
-    id: 'x-' + Date.now().toString(36),
-    title,
-    summary: $('f_summary').value.trim(),
-    cover: $('f_cover').value.trim(),
-    tags,
-    link: $('f_link').value.trim(),
-    date: $('f_date').value || today(),
-    order: list().length + 1,
-    pinned: false
-  });
-  $('resetForm').click();
-  render();
-};
-
-$('resetForm').onclick = () => {
-  ['f_title','f_summary','f_tags','f_link','f_cover'].forEach(id => $(id).value = '');
-  $('f_date').value = today();
-};
-
-function preview(){ $('preview').textContent = JSON.stringify(list(), null, 2); }
-
-/* ---------- 发布 ---------- */
-$('publishBtn').onclick = async () => {
-  $('saveCfg').click();
-  if (!cfg.token) { alert('先在第一步填 Token'); return; }
-  clearLog('log');
-  const path = `data/${fileName()}.json`;
-  try {
-    log('log', '→ 写入 ' + path + '（' + list().length + ' 条）');
-    $('publishBtn').disabled = true;
-    renumber();
-    const r = await ghPut(path, JSON.stringify(list(), null, 2) + '\n', 'update ' + fileName());
-    log('log', '✓ 已提交，commit ' + (r.commit?.sha || '').slice(0, 7));
-    log('log', '约 30 秒后刷新网站即可看到。');
-    msg('loadMsg', '发布成功');
-  } catch (e) {
-    log('log', '✗ 失败：' + e.message);
-  } finally {
-    $('publishBtn').disabled = false;
-  }
-};
-
-$('downloadBtn').onclick = () => {
-  renumber();
-  const blob = new Blob([JSON.stringify(list(), null, 2) + '\n'], { type: 'application/json' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = fileName() + '.json';
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
-};
-
-$('copyBtn').onclick = async () => {
-  renumber();
-  try { await navigator.clipboard.writeText(JSON.stringify(list(), null, 2)); msg('loadMsg', '已复制'); }
-  catch { msg('loadMsg', '复制失败，请手动复制下面的 JSON', true); }
-};
-
-/* ---------- 图片上传 ---------- */
-$('upBtn').onclick = async () => {
-  const f = $('imgFile').files[0];
-  if (!f) { alert('先选一张图'); return; }
-  $('saveCfg').click();
-  if (!cfg.token) { alert('先在第一步填 Token'); return; }
-  clearLog('imgLog');
-  $('upBtn').disabled = true;
-  try {
-    log('imgLog', '→ 压缩 ' + f.name + '（' + Math.round(f.size/1024) + ' KB）');
-    const resized = await shrinkImage(f, 1200);
-    log('imgLog', '→ 压缩后 ' + Math.round(resized.size/1024) + ' KB');
-    const name = f.name.replace(/\.[^.]+$/, '') + '.webp';
-    const path = 'images/' + name;
-    const b64 = await fileToB64(resized);
-    log('imgLog', '→ 上传到 ' + path);
-    const r = await ghPutRaw(path, b64, 'upload ' + name);
-    log('imgLog', '✓ 完成，commit ' + (r.commit?.sha || '').slice(0, 7));
-    log('imgLog', '路径：' + path);
-    $('f_cover').value = path;
-    log('imgLog', '（已自动填进「封面图」，直接点「添加到列表」即可）');
-  } catch (e) {
-    log('imgLog', '✗ 失败：' + e.message);
-  } finally {
-    $('upBtn').disabled = false;
-  }
-};
-
-async function ghPutRaw(path, b64, message){
-  let sha = null;
-  try { const cur = await ghGet(path); if (cur) sha = cur.sha; } catch (e) {}
-  const body = { message, content: b64, branch: cfg.branch };
-  if (sha) body.sha = sha;
-  const r = await fetch(`${apiBase()}/contents/${path}`, {
-    method: 'PUT',
-    headers: { ...headers(), 'Content-Type': 'application/json' },
-    body: JSON.stringify(body)
-  });
-  if (!r.ok) throw new Error(r.status + ' ' + (await r.text()).slice(0, 300));
-  return r.json();
-}
-
-function shrinkImage(file, maxSide){
-  return new Promise((resolve, reject) => {
-    const img = new Image();
-    const url = URL.createObjectURL(file);
-    img.onload = () => {
-      let { width: w, height: h } = img;
-      const k = Math.min(1, maxSide / Math.max(w, h));
-      w = Math.round(w * k); h = Math.round(h * k);
-      const c = document.createElement('canvas');
-      c.width = w; c.height = h;
-      c.getContext('2d').drawImage(img, 0, 0, w, h);
-      URL.revokeObjectURL(url);
-      c.toBlob(b => b ? resolve(b) : reject(new Error('转码失败')), 'image/webp', 0.86);
-    };
-    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('图片读取失败')); };
-    img.src = url;
-  });
-}
-
-function fileToB64(blob){
-  return new Promise((resolve, reject) => {
-    const r = new FileReader();
-    r.onload = () => resolve(String(r.result).split(',')[1] || '');
-    r.onerror = () => reject(new Error('读取失败'));
-    r.readAsDataURL(blob);
-  });
-}
-
-render();
-</script>
+<script src="assets/admin-files.js" defer></script>
+<script src="assets/admin.js" defer></script>
 </body>
 </html>
