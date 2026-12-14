@@ -234,7 +234,8 @@
     };
 
     var tools = $('tools');
-    tools.appendChild(buildTools(items, state, paint, { hay: hay, placeholder: '搜索资料名或学科…' }));
+    var hint = ({ campus: '搜教务、课程、活动…', competition: '搜竞赛名或关键词…' })[window.__currentMod] || '搜索资料名或学科…';
+    tools.appendChild(buildTools(items, state, paint, { hay: hay, placeholder: hint }));
 
     var box = document.createElement('div');
     mount.appendChild(box);
@@ -452,6 +453,7 @@
       return;
     }
 
+    window.__currentMod = mod.id;
     getJSON('data/' + mod.id + '.json').then(function (list) {
       var items = Array.isArray(list) ? list.slice().sort(sortItems) : [];
       clearBody();
