@@ -8,23 +8,72 @@
     "gate": null
   },
   "modules": [
-    { "id": "calendar", "title": "calendar", "type": "calendar", "order": 1, "pinnedLinks": [] },
-    { "id": "activity", "title": "activity", "type": "links", "order": 2,
+    {
+      "id": "calendar",
+      "title": "calendar",
+      "type": "calendar",
+      "order": 1,
+      "pinnedLinks": []
+    },
+    {
+      "id": "campus",
+      "title": "campus",
+      "type": "files",
+      "order": 2,
       "pinnedLinks": [
-        { "label": "今日校园 · 趣活动", "url": "https://ahnu.campusphere.net/wec-amp-boya/mobile/index.html?botId=721032700739190784&login=0", "note": "活动报名 · 二课学分" }
+        {
+          "label": "本科教务 · 查成绩",
+          "url": "https://jw.ahnu.edu.cn/student/home",
+          "note": "成绩 · 绩点 · 排名"
+        },
+        {
+          "label": "培养方案",
+          "url": "https://tao.ahnu.edu.cn/xzsd/pyfa.htm",
+          "note": "学分构成"
+        },
+        {
+          "label": "今日校园 · 趣活动",
+          "url": "https://ahnu.campusphere.net/portal/index.html",
+          "note": "活动报名 · 二课学分"
+        }
       ]
     },
-    { "id": "competition", "title": "competition", "type": "links", "order": 3,
+    {
+      "id": "competition",
+      "title": "competition",
+      "type": "files",
+      "order": 3,
       "pinnedLinks": [
-        { "label": "创在师大 · 赛事通知", "url": "https://cxcy.ahnu.edu.cn/index/tzgg.htm", "note": "校级选拔赛都在这 · 竞赛学分" }
+        {
+          "label": "创在师大 · 赛事通知",
+          "url": "https://cxcy.ahnu.edu.cn/index/tzgg.htm",
+          "note": "校级选拔赛都在这"
+        },
+        {
+          "label": "外研社 · 国才杯",
+          "url": "https://uchallenge.unipus.cn/",
+          "note": "英专第一赛事 · 五项"
+        },
+        {
+          "label": "竞赛学分认定目录",
+          "url": "https://tao.ahnu.edu.cn/xzsd/xkjs.htm",
+          "note": "哪些比赛能算学分"
+        }
       ]
     },
-    { "id": "database", "title": "database", "type": "files", "order": 4,
-      "pinnedLinks": [
-        { "label": "本科教务 · 查成绩", "url": "https://jw.ahnu.edu.cn/student/home", "note": "成绩 · 绩点 · 排名" },
-        { "label": "培养方案", "url": "https://tao.ahnu.edu.cn/xzsd/pyfa.htm", "note": "学分构成" }
-      ]
+    {
+      "id": "database",
+      "title": "database",
+      "type": "files",
+      "order": 4,
+      "pinnedLinks": []
     },
-    { "id": "other", "title": "other", "type": "list", "order": 5, "pinnedLinks": [] }
+    {
+      "id": "other",
+      "title": "other",
+      "type": "list",
+      "order": 5,
+      "pinnedLinks": []
+    }
   ]
 }
