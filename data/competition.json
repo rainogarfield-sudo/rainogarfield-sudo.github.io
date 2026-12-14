@@ -1,1 +1,164 @@
-[]
+[
+  {
+    "title": "外研社 · 国才杯 Uchallenge",
+    "group": "外语类 · 核心",
+    "note": "演讲 / 写作 / 阅读 / 笔译 / 口译 五项赛事，校赛→省赛→国赛。英专含金量最高，综测与保研都认。",
+    "url": "https://uchallenge.unipus.cn/",
+    "tags": [
+      "英专",
+      "国赛",
+      "置顶"
+    ],
+    "order": 1
+  },
+  {
+    "title": "21 世纪杯英语演讲比赛",
+    "group": "外语类 · 核心",
+    "note": "中国日报主办，演讲与写作两赛道，校内初选多在秋季学期。",
+    "url": "https://contest.i21st.cn/2026/",
+    "tags": [
+      "英专",
+      "演讲"
+    ],
+    "order": 2
+  },
+  {
+    "title": "韩素音国际翻译大赛",
+    "group": "外语类 · 核心",
+    "note": "中国翻译协会主办，英译汉 / 汉译英双向。翻译方向公认含金量最高。",
+    "url": "https://www.tac-online.org.cn/",
+    "tags": [
+      "英专",
+      "翻译"
+    ],
+    "order": 3
+  },
+  {
+    "title": "CATTI 杯全国翻译大赛",
+    "group": "外语类 · 核心",
+    "note": "与 CATTI 考试同源，实务导向；考 CATTI 前练手最合适。",
+    "url": "https://www.catticenter.com/",
+    "tags": [
+      "英专",
+      "翻译"
+    ],
+    "order": 4
+  },
+  {
+    "title": "外教社 · 跨文化能力大赛",
+    "group": "外语类 · 核心",
+    "note": "「外教社杯」系列赛事入口，含跨文化能力大赛、教学大赛。",
+    "url": "https://www.sflep.com/",
+    "tags": [
+      "英专"
+    ],
+    "order": 5
+  },
+  {
+    "title": "外研社（赛事与资源总站）",
+    "group": "外语类 · 核心",
+    "note": "国才杯、英语辩论赛、教学之星等赛事的发布方，也是教材与备赛资源库。",
+    "url": "https://www.fltrp.com/",
+    "tags": [
+      "英专",
+      "资源"
+    ],
+    "order": 6
+  },
+  {
+    "title": "全国大学生英语竞赛 NECCS",
+    "group": "外语类 · 核心",
+    "note": "官网常年不稳定，报名与考场以学院/教务处通知为准，这里直接连到校内公告。",
+    "url": "https://tao.ahnu.edu.cn/tzgg.htm",
+    "tags": [
+      "英专",
+      "考试类"
+    ],
+    "order": 7
+  },
+  {
+    "title": "师范生教学技能竞赛（校内）",
+    "group": "师范 / 教学技能",
+    "note": "田家炳杯、长三角师范生基本功大赛等赛事的校内选拔与考场安排。",
+    "url": "http://shifan.ahnu.edu.cn/sfsbs.htm",
+    "tags": [
+      "师范"
+    ],
+    "order": 8
+  },
+  {
+    "title": "中国国际大学生创新大赛",
+    "group": "不限专业 · 高含金量",
+    "note": "原「互联网+」。团队赛，可跨专业组队；金奖在综测里权重很高。",
+    "url": "https://cy.ncss.cn/",
+    "tags": [
+      "国赛",
+      "团队"
+    ],
+    "order": 9
+  },
+  {
+    "title": "挑战杯",
+    "group": "不限专业 · 高含金量",
+    "note": "课外学术科技作品竞赛 + 创业计划竞赛两条赛道。",
+    "url": "https://www.tiaozhanbei.net/",
+    "tags": [
+      "国赛",
+      "团队"
+    ],
+    "order": 10
+  },
+  {
+    "title": "全国大学生职业规划大赛",
+    "group": "不限专业 · 高含金量",
+    "note": "学信网账号登录，生涯闯关 + 就业赛道。",
+    "url": "https://zgs.chsi.com.cn/",
+    "tags": [
+      "国赛"
+    ],
+    "order": 11
+  },
+  {
+    "title": "大创（科研训练项目）",
+    "group": "不限专业 · 高含金量",
+    "note": "校级立项 → 省级 → 国家级，结题可折算创新学分。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/kyxl.htm",
+    "tags": [
+      "学分",
+      "项目"
+    ],
+    "order": 12
+  },
+  {
+    "title": "创在师大 · 赛事通知",
+    "group": "校内赛事与通知",
+    "note": "校级选拔赛最集中的发布地，含省赛国赛的转发。",
+    "url": "https://cxcy.ahnu.edu.cn/index/tzgg.htm",
+    "tags": [
+      "必看",
+      "校内"
+    ],
+    "order": 13
+  },
+  {
+    "title": "学科竞赛目录与学分认定",
+    "group": "校内赛事与通知",
+    "note": "官方竞赛目录、获奖认定办法——决定一场比赛能不能算学分。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/xkjs.htm",
+    "tags": [
+      "学分",
+      "官方"
+    ],
+    "order": 14
+  },
+  {
+    "title": "教务处通知（赛事转发）",
+    "group": "校内赛事与通知",
+    "note": "四六级、竞赛、选课的统一公告栏。",
+    "url": "https://tao.ahnu.edu.cn/tzgg.htm",
+    "tags": [
+      "校内"
+    ],
+    "order": 15
+  }
+]
