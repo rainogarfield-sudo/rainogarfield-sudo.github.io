@@ -1,1 +1,331 @@
-[]
+[
+  {
+    "title": "本科教务系统 · 成绩与绩点",
+    "group": "查成绩 / 排名",
+    "note": "统一身份认证登录。成绩、绩点、专业排名、选课、考试安排都在这里。",
+    "url": "https://jw.ahnu.edu.cn/student/home",
+    "tags": [
+      "置顶",
+      "成绩"
+    ],
+    "order": 1
+  },
+  {
+    "title": "学习通 · 综合成绩与排名",
+    "group": "查成绩 / 排名",
+    "note": "线上课程（学习通）的得分、班级排名、课程图谱。",
+    "url": "https://stat2-ans.chaoxing.com/stat2/overall-score/stu-score",
+    "tags": [
+      "网课"
+    ],
+    "order": 2
+  },
+  {
+    "title": "四六级报名与成绩",
+    "group": "查成绩 / 排名",
+    "note": "CET 报名、准考证打印、成绩查询。学校通知见本科生院。",
+    "url": "https://cet-bm.neea.edu.cn/",
+    "tags": [
+      "考试"
+    ],
+    "order": 3
+  },
+  {
+    "title": "本科生院 · 通知公告",
+    "group": "教务 / 学籍",
+    "note": "选课、考试、四六级、毕业论文的第一手通知，几乎每周更新。",
+    "url": "https://tao.ahnu.edu.cn/tzgg.htm",
+    "tags": [
+      "必看"
+    ],
+    "order": 4
+  },
+  {
+    "title": "培养方案（学分构成）",
+    "group": "教务 / 学籍",
+    "note": "你的专业要修多少学分、必修选修各是什么，全在这里。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/pyfa.htm",
+    "tags": [
+      "学分"
+    ],
+    "order": 5
+  },
+  {
+    "title": "考试管理",
+    "group": "教务 / 学籍",
+    "note": "考试安排、缓考、重修、补考规则。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/ksgl.htm",
+    "tags": [
+      "考试"
+    ],
+    "order": 6
+  },
+  {
+    "title": "选排课管理",
+    "group": "教务 / 学籍",
+    "note": "选课时间、退改选规则、体育课与通识课说明。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/xpkgl.htm",
+    "tags": [
+      "选课"
+    ],
+    "order": 7
+  },
+  {
+    "title": "学籍学位管理",
+    "group": "教务 / 学籍",
+    "note": "学籍异动、休复学、学位授予条件。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/xjxwgl.htm",
+    "tags": [],
+    "order": 8
+  },
+  {
+    "title": "推免工作（保研）",
+    "group": "教务 / 学籍",
+    "note": "推免政策、名额分配、时间节点。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/tmgz.htm",
+    "tags": [
+      "保研"
+    ],
+    "order": 9
+  },
+  {
+    "title": "毕业论文（设计）",
+    "group": "教务 / 学籍",
+    "note": "开题、查重、答辩安排；提交系统在 fanyu.com。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/bylw.htm",
+    "tags": [],
+    "order": 10
+  },
+  {
+    "title": "网上办事大厅",
+    "group": "教务 / 学籍",
+    "note": "证明开具、各类申请与审批的一站式入口。",
+    "url": "https://ehall.ahnu.edu.cn/new/index.html",
+    "tags": [
+      "一站式"
+    ],
+    "order": 11
+  },
+  {
+    "title": "学生办事指南",
+    "group": "教务 / 学籍",
+    "note": "学生证补办、成绩单、在读证明等流程说明。",
+    "url": "https://tao.ahnu.edu.cn/ssfw/xsbszn.htm",
+    "tags": [],
+    "order": 12
+  },
+  {
+    "title": "创在师大 · 赛事通知",
+    "group": "竞赛 / 科研",
+    "note": "校级选拔赛几乎都发在这里，含省赛国赛转发。竞赛学分来源。",
+    "url": "https://cxcy.ahnu.edu.cn/index/tzgg.htm",
+    "tags": [
+      "必看",
+      "学分"
+    ],
+    "order": 13
+  },
+  {
+    "title": "学科竞赛（本科生院）",
+    "group": "竞赛 / 科研",
+    "note": "学科竞赛目录、获奖认定、竞赛学分折算。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/xkjs.htm",
+    "tags": [
+      "学分"
+    ],
+    "order": 14
+  },
+  {
+    "title": "科研训练（大创）",
+    "group": "竞赛 / 科研",
+    "note": "大创项目申报、中期检查、结题。",
+    "url": "https://tao.ahnu.edu.cn/xzsd/kyxl.htm",
+    "tags": [
+      "大创"
+    ],
+    "order": 15
+  },
+  {
+    "title": "挑战杯官网",
+    "group": "竞赛 / 科研",
+    "note": "章程、赛道设置、作品提交。",
+    "url": "https://www.tiaozhanbei.net/",
+    "tags": [
+      "国赛"
+    ],
+    "order": 16
+  },
+  {
+    "title": "全国大学生职业规划大赛",
+    "group": "竞赛 / 科研",
+    "note": "学信网账号登录，生涯闯关 + 报名。",
+    "url": "https://zgs.chsi.com.cn/",
+    "tags": [
+      "国赛"
+    ],
+    "order": 17
+  },
+  {
+    "title": "师范生比赛",
+    "group": "竞赛 / 科研",
+    "note": "教师教育实训中心的师范生教学技能竞赛。",
+    "url": "http://shifan.ahnu.edu.cn/sfsbs.htm",
+    "tags": [
+      "师范"
+    ],
+    "order": 18
+  },
+  {
+    "title": "学习通（超星）",
+    "group": "课程 / 网课",
+    "note": "网课视频、作业、考试、签到。",
+    "url": "https://i.mooc.chaoxing.com/",
+    "tags": [
+      "网课"
+    ],
+    "order": 19
+  },
+  {
+    "title": "赭麓学堂",
+    "group": "课程 / 网课",
+    "note": "本校超星门户，部分校本课程在这里。",
+    "url": "http://ahnu.gj.chaoxing.com/portal/",
+    "tags": [
+      "网课"
+    ],
+    "order": 20
+  },
+  {
+    "title": "中国大学 MOOC",
+    "group": "课程 / 网课",
+    "note": "慕课选修、通识课学分来源之一。",
+    "url": "https://www.icourse163.org/",
+    "tags": [
+      "慕课"
+    ],
+    "order": 21
+  },
+  {
+    "title": "WeLearn（外教社）",
+    "group": "课程 / 网课",
+    "note": "英语视听说、读写课程的线上作业平台。",
+    "url": "https://welearn.sflep.com/",
+    "tags": [
+      "英语"
+    ],
+    "order": 22
+  },
+  {
+    "title": "国才考试模考",
+    "group": "课程 / 网课",
+    "note": "国才考试在线模考与真题。",
+    "url": "https://mokao.etic.claonline.cn/a/mock/index",
+    "tags": [
+      "英语"
+    ],
+    "order": 23
+  },
+  {
+    "title": "今日校园 · 趣活动",
+    "group": "活动 / 第二课堂",
+    "note": "活动报名、第二课堂学分。网页版入口，手机装「今日校园」App 更顺。",
+    "url": "https://ahnu.campusphere.net/wec-amp-boya/mobile/index.html?botId=721032700739190784&login=0",
+    "tags": [
+      "二课",
+      "必看"
+    ],
+    "order": 24
+  },
+  {
+    "title": "第二课堂（团委）",
+    "group": "活动 / 第二课堂",
+    "note": "二课政策、活动公示、学分认定说明。",
+    "url": "https://gqt.ahnu.edu.cn/xwdt/dekt.htm",
+    "tags": [
+      "二课"
+    ],
+    "order": 25
+  },
+  {
+    "title": "团委通知公告",
+    "group": "活动 / 第二课堂",
+    "note": "志愿活动、社会实践、学生组织招新。",
+    "url": "https://gqt.ahnu.edu.cn/tzgg.htm",
+    "tags": [],
+    "order": 26
+  },
+  {
+    "title": "一站式学生社区",
+    "group": "活动 / 第二课堂",
+    "note": "社区活动、场地预约、学生助理。",
+    "url": "https://community.ahnu.edu.cn/",
+    "tags": [],
+    "order": 27
+  },
+  {
+    "title": "学工部（学生工作处）",
+    "group": "奖助 / 学工",
+    "note": "评奖评优、资助、宿舍、心理的总入口。",
+    "url": "https://xsc1.ahnu.edu.cn/",
+    "tags": [],
+    "order": 28
+  },
+  {
+    "title": "资助育人（奖助学金）",
+    "group": "奖助 / 学工",
+    "note": "国奖、励志、助学金、勤工助学的通知与名单。",
+    "url": "https://xsc1.ahnu.edu.cn/zzyr.htm",
+    "tags": [
+      "钱"
+    ],
+    "order": 29
+  },
+  {
+    "title": "心理健康教育中心",
+    "group": "奖助 / 学工",
+    "note": "预约咨询、心理测评。",
+    "url": "http://xljkjyzx.ahnu.edu.cn/",
+    "tags": [],
+    "order": 30
+  },
+  {
+    "title": "图书馆",
+    "group": "图书馆 / 资源",
+    "note": "书目检索、数据库、空间预约。",
+    "url": "https://lib.ahnu.edu.cn/",
+    "tags": [
+      "资源"
+    ],
+    "order": 31
+  },
+  {
+    "title": "借阅 / 续借 / 数据库导航",
+    "group": "图书馆 / 资源",
+    "note": "查借了什么书、续借、进中文外文数据库。",
+    "url": "http://210.45.195.119:8013/",
+    "tags": [
+      "资源"
+    ],
+    "order": 32
+  },
+  {
+    "title": "WebVPN 使用指南",
+    "group": "图书馆 / 资源",
+    "note": "不在学校也能进教务、图书馆、知网。",
+    "url": "https://imc.ahnu.edu.cn/info/1470/5232.htm",
+    "tags": [
+      "校外"
+    ],
+    "order": 33
+  },
+  {
+    "title": "四级真题（在线刷）",
+    "group": "图书馆 / 资源",
+    "note": "CET-4 历年真题 PDF 与在线练习。",
+    "url": "https://zhenti.burningvocabulary.cn/cet4",
+    "tags": [
+      "英语"
+    ],
+    "order": 34
+  }
+]
