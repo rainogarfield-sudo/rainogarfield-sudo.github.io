@@ -114,7 +114,7 @@
       (it.tags || []).forEach(function (t) { if (t && tags.indexOf(t) < 0) tags.push(t); });
     });
 
-    tags.slice(0, 12).forEach(function (t) {
+    tags.slice(0, 8).forEach(function (t) {
       var c = document.createElement('button');
       c.type = 'button';
       c.className = 'chip' + (state.tag === t ? ' on' : '');
@@ -257,17 +257,22 @@
         return;
       }
 
-      // 按学科分组
+      // 按学科分组（组的先后由组内最小 order 决定，order 相同再按拼音）
       var groups = {};
+      var minOrder = {};
       shown.forEach(function (it) {
         var k = String(it.subject || it.group || '').trim() || '未分类';
         (groups[k] = groups[k] || []).push(it);
+        var o = Number(it.order);
+        if (!isFinite(o)) o = 999;
+        if (minOrder[k] === undefined || o < minOrder[k]) minOrder[k] = o;
       });
 
       var keys = Object.keys(groups).sort(function (a, b) {
         if (a === '未分类') return 1;
         if (b === '未分类') return -1;
-        return a.localeCompare(b, 'zh');
+        var d = minOrder[a] - minOrder[b];
+        return d !== 0 ? d : a.localeCompare(b, 'zh');
       });
 
       box.innerHTML = keys.map(function (k) {
